@@ -5,6 +5,6 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    proxy: { "/api": { target: "https://studyaibackend-kjyx.onrender.com/", changeOrigin: true } }
+    proxy: { "/api": { target: "https://studyaibackend-kjyx.onrender.com", changeOrigin: true } }
   }
 });
